@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>brown girl discourse · coming soon</title>
+  <meta name="description" content="Decolonial breath tending with Suks. Coming soon.">
+  <meta property="og:title" content="brown girl discourse">
+  <meta property="og:description" content="Decolonial breath tending with Suks. Coming soon.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌊</text></svg>">
+  <style>
+    :root {
+      --sand: #f4ecdf;
+      --ink: #2b1d14;
+      --muted: #6b5747;
+      --sun: #e8b931;
+      --sea: #2f5d62;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--sand);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 3rem 1.5rem 2rem;
+      gap: 1.5rem;
+    }
+    .sun {
+      width: 64px; height: 64px; border-radius: 50%;
+      background: var(--sun);
+      animation: breathe 8s ease-in-out infinite;
+    }
+    @keyframes breathe {
+      0%, 100% { transform: scale(0.85); opacity: 0.85; }
+      45% { transform: scale(1.1); opacity: 1; }
+    }
+    h1 {
+      font-weight: normal;
+      font-size: clamp(2.2rem, 7vw, 4.5rem);
+      letter-spacing: -0.02em;
+      line-height: 1.05;
+    }
+    .tagline {
+      font-style: italic;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.6vw, 1.25rem);
+      max-width: 32rem;
+      line-height: 1.5;
+    }
+    .soon {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.3em;
+      font-size: 0.8rem;
+      color: var(--sea);
+      border-top: 1px solid var(--sun);
+      border-bottom: 1px solid var(--sun);
+      padding: 0.6rem 1.2rem;
+    }
+    a.ig {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: var(--ink);
+      font-size: 0.95rem;
+      text-decoration: none;
+      border-bottom: 2px solid var(--sun);
+      padding-bottom: 2px;
+    }
+    a.ig:hover { color: var(--sea); }
+    .waves { display: block; width: 100%; height: 90px; }
+    .waves path { animation: drift 12s ease-in-out infinite alternate; }
+    .waves path:nth-child(2) { animation-duration: 16s; }
+    @keyframes drift {
+      from { transform: translateX(-40px); }
+      to { transform: translateX(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sun, .waves path { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="sun" aria-hidden="true"></div>
+    <h1>brown girl discourse</h1>
+    <p class="tagline">Decolonial breath tending with Suks.<br>Breath, body and politics, in the same room.</p>
+    <p class="soon">Coming soon</p>
+    <a class="ig" href="https://www.instagram.com/browngirldiscourse/">Follow along on Instagram · @browngirldiscourse</a>
+  </main>
+  <svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-40 50 C 200 20, 400 80, 640 50 S 1080 20, 1480 50 L1480 90 L-40 90 Z" fill="#2f5d62" opacity="0.35"/>
+    <path d="M-40 65 C 240 40, 480 90, 720 65 S 1160 40, 1480 65 L1480 90 L-40 90 Z" fill="#2f5d62" opacity="0.7"/>
+  </svg>
+</body>
+</html>
